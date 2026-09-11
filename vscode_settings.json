@@ -1,0 +1,119 @@
+{
+  // Segurança
+  "security.workspace.trust.untrustedFiles": "newWindow",
+  // Atualizações
+  "update.mode": "start",
+  "update.showReleaseNotes": false,
+  // Janela & Workbench
+  "window.titleBarStyle": "custom",
+  "window.openFilesInNewWindow": "on",
+  "window.commandCenter": true,
+  "window.newWindowProfile": "Default",
+  "workbench.startupEditor": "none",
+  "workbench.editor.labelFormat": "short",
+  "workbench.editor.closeOnFileDelete": true,
+  "workbench.editor.highlightModifiedTabs": true,
+  "workbench.editor.empty.hint": "hidden",
+  "workbench.iconTheme": "catppuccin-macchiato",
+  "workbench.colorTheme": "Bearded Theme Arc Blueberry",
+  // Editor
+  "editor.fontSize": 14,
+  "editor.lineHeight": 1.5,
+  "editor.tabSize": 2,
+  "editor.rulers": [
+    80,
+    120
+  ],
+  "editor.inlineSuggest.enabled": true,
+  "editor.suggest.preview": true,
+  "editor.smoothScrolling": true,
+  "editor.formatOnSave": true,
+  // "editor.defaultFormatter": "esbenp.prettier-vscode",
+  "editor.defaultFormatter": "biomejs.biome",
+  "editor.codeActionsOnSave": {
+    "source.fixAll.biome": "always",
+    "source.organizeImports.biome": "always"
+    // "source.fixAll.eslint": "always",
+    // "source.organizeImports.eslint": "never"
+  },
+  "editor.renderWhitespace": "boundary",
+  "editor.guides.bracketPairs": "active",
+  "editor.hover.sticky": true,
+  "editor.minimap.enabled": false,
+  "editor.suggestSelection": "first",
+  "editor.renderLineHighlight": "gutter",
+  "editor.hideCursorInOverviewRuler": true,
+  "editor.find.addExtraSpaceOnTop": false,
+  "editor.stickyScroll.enabled": false,
+  "editor.tabCompletion": "on",
+  "editor.quickSuggestions": {
+    "other": true,
+    "comments": false,
+    "strings": true
+  },
+  // Navegação
+  "breadcrumbs.enabled": true,
+  // Explorer / Files
+  "explorer.compactFolders": false,
+  "explorer.confirmDragAndDrop": true,
+  "explorer.confirmDelete": true,
+  "explorer.confirmPasteNative": false,
+  "files.autoSave": "afterDelay",
+  "files.associations": {
+    ".env*": "dotenv",
+    ".env.*": "dotenv",
+    ".prettierrc": "json",
+    "*.tsx": "typescriptreact",
+    "*.css": "tailwindcss"
+  },
+  // Terminal
+  "terminal.integrated.fontSize": 14,
+  "terminal.integrated.showExitAlert": false,
+  "terminal.integrated.gpuAcceleration": "auto",
+  "terminal.integrated.env.osx": {
+    "FIG_NEW_SESSION": "1"
+  },
+  // Sugestões & Auto Imports
+  "js/ts.suggest.autoImports": true,
+  "js/ts.updateImportsOnFileMove.enabled": "always",
+  // Formatação por linguagem
+  "[prisma]": {
+    "editor.defaultFormatter": "Prisma.prisma",
+    "editor.formatOnSave": true
+  },
+  // ESLint
+  "eslint.useFlatConfig": true,
+  "eslint.validate": [
+    "javascript",
+    "typescript",
+    "javascriptreact",
+    "typescriptreact"
+  ],
+  // Git
+  "git.autofetch": true,
+  // Spell Check
+  "cSpell.language": "en, pt_PT",
+  "cSpell.allowCompoundWords": true,
+  "json.schemaDownload.trustedDomains": {
+    "https://biomejs.dev": true,
+    "https://biomejs.dev/schemas/2.2.0/schema.json": true,
+    "https://developer.microsoft.com/json-schemas/": true,
+    "https://json-schema.org/": true,
+    "https://json.schemastore.org/": true,
+    "https://raw.githubusercontent.com/devcontainers/spec/": true,
+    "https://raw.githubusercontent.com/microsoft/vscode/": true,
+    "https://schemastore.azurewebsites.net/": true,
+    "https://ui.shadcn.com": true,
+    "https://unpkg.com": true,
+    "https://www.schemastore.org/": true
+  },
+  "terminal.integrated.initialHint": false,
+  "github.copilot.enable": {
+    "*": false,
+    "plaintext": false,
+    "markdown": false,
+    "scminput": false
+  },
+  "gitlens.graph.details.location": "auto",
+  "js/ts.experimental.useTsgo": true
+}
