@@ -17,10 +17,11 @@ source $ZSH/oh-my-zsh.sh
 
 # History
 HISTFILE="$HOME/.zsh_history"
-HISTSIZE=50000
-SAVEHIST=50000
+HISTSIZE=1000000000000
+SAVEHIST=1000000000000
 
 setopt append_history
+setopt inc_append_history
 setopt share_history
 setopt hist_expire_dups_first
 setopt hist_ignore_dups
